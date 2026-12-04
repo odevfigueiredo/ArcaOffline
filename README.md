@@ -1,6 +1,6 @@
 # Arca Offline 0.3.0
 
-Cofre digital familiar para Android 8.0 ou superior. Guarde documentos, contatos e planos familiares no celular e gerencie o cofre pelo navegador de outro dispositivo na rede local. O Arca funciona sem conexão com a internet. [Conversa de origem](https://chatgpt.com/c/6af7d041-b66c-83e9-b103-908683f64357)
+Cofre digital familiar para Android 8.0 ou superior. Guarde documentos, contatos e planos familiares no celular e gerencie o cofre pelo navegador de outro dispositivo na rede local. O Arca funciona sem conexão com a internet.
 
 <div align="center">
   <img src="screenshots/web-painel.png" width="92%" alt="Painel do Arca Offline com categorias, busca e registros fictícios" />
