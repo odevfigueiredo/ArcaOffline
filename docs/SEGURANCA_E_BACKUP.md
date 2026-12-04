@@ -23,3 +23,7 @@ Use uma frase-senha exclusiva. O cofre usa uma senha principal local. A recupera
 ## Sessões pelo navegador
 
 O cofre só atende ao navegador durante uma sessão HTTPS iniciada pelo usuário no Android. A autoridade da instalação é exportada para conferência e instalação explícita no cliente. Use um navegador de confiança, especialmente para abrir ou salvar anexos. O término da sessão fecha o servidor e limpa o painel. Arquivos já baixados continuam sob responsabilidade do usuário. [Guia de acesso web](ACESSO_WEB.md)
+
+## Validação antes de nova distribuição
+
+Executar em aparelho físico com cofre sintético: bloquear durante sessão web, verificar expiração e revogação, recusar pareamento reutilizado, certificados/hosts incorretos e acesso de outro dispositivo sem autorização. Testar restauração com senha incorreta, backup truncado ou adulterado, falta de espaço e interrupção durante gravação. Verificar que o cofre anterior permanece intacto após erro. Revisar exposição de anexos descriptografados e do renderizador PDF. Testar clientes Android, Windows e iOS separadamente. Registrar resultados com revisão do código e modelo de aparelho, sem dados reais. A documentação não substitui auditoria independente de segurança; nenhuma nova validação física foi executada nesta revisão.
