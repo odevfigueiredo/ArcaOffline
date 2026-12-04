@@ -8,6 +8,8 @@ Cofre digital familiar para Android 8.0 ou superior. Guarde documentos, contatos
   <sub>Cofre aberto no navegador, com registros sintéticos usados na validação.</sub>
 </div>
 
+[![Compilar APK de testes](https://github.com/odevfigueiredo/ArcaOffline/actions/workflows/build-apk.yml/badge.svg?branch=main)](https://github.com/odevfigueiredo/ArcaOffline/actions/workflows/build-apk.yml)
+
 ## O que o Arca guarda
 
 - Até **350 registros** com título, categoria, notas, telefone e data importante. A busca ignora maiúsculas e acentos.
@@ -25,7 +27,7 @@ No navegador você pode buscar, filtrar, criar, editar e excluir registros, cons
 
 ## Instalação
 
-1. Abra o APK de teste gerado em [app-debug.apk](app/build/outputs/apk/debug/app-debug.apk) no Android ou instale com `adb install -r app/build/outputs/apk/debug/app-debug.apk`.
+1. Abra o APK de teste gerado em `app-debug.apk` no Android ou instale com `adb install -r app/build/outputs/apk/debug/app-debug.apk`.
 2. Crie o cofre com uma senha principal de pelo menos 10 caracteres ou restaure um arquivo `.arca`. Guarde uma cópia da senha em um local seguro.
 3. Para experimentar com dados fictícios, importe [backup-exemplo.arca](examples/backup-exemplo.arca) com a senha `ExemploArca2026!`. Use uma senha diferente para seus dados.
 
