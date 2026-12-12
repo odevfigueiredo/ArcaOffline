@@ -15,7 +15,7 @@ Testes realizados em 20 de novembro de 2026. APK de depuração para Android 8.0
 | Gerenciamento no Edge | Pareamento, busca sem acento, prévia de texto, download de anexo, criação, edição, exclusão, revisão obsoleta, recarga de sessão, layout com 390 px sem rolagem lateral e encerramento pelo Android aprovados. A página esvaziou o painel ao detectar a desconexão. Zero requisições do painel a recursos externos. |
 | Backup pelo navegador | O SHA-256 do download coincidiu com o arquivo privado no Android. O arquivo foi reaberto com a senha de teste e continha os sete registros sintéticos esperados. |
 | Android sem Wi-Fi | A suíte de oito grupos voltou a passar em Android 16 com modo avião e Wi-Fi desligado. No Android 8.0, a instrumentação confirmou janela protegida e PDF paginado em processo isolado. |
-| Validação visual | Seis capturas reais do APK no Edge, em desktop e tela estreita, revisadas e incluídas na [galeria do README](../README.md#-galeria). A imagem do cofre usada na interface foi criada com ImageGen. |
+| Validação visual | Seis capturas reais do APK no Edge, em desktop e tela estreita, revisadas e incluídas na [galeria do guia técnico](GUIA.md#galeria). A imagem do cofre usada na interface foi criada com ImageGen. |
 
 O teste web usou emuladores e uma ponte local para o navegador do Windows. Testes com aparelhos físicos na mesma rede, instalação da autoridade em clientes iOS e auditoria independente de segurança continuam pendentes.
 
