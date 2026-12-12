@@ -49,7 +49,7 @@ Use JDK 17, Android SDK Platform 35 e Build Tools 35.0.0. Defina `JAVA_HOME` e `
 .\gradlew.bat :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug
 ```
 
-No Linux e macOS, use `bash ./gradlew` com as mesmas tarefas. Se o OneDrive bloquear arquivos intermediários no Windows, compile uma cópia local fora da sincronização. A compilação inicial pode precisar de internet. O workflow **Compilar APK de testes** também gera o artefato `arca-offline-debug-apk` no GitHub Actions.
+No Linux e macOS, use `bash ./gradlew` com as mesmas tarefas. Se o OneDrive bloquear arquivos intermediários no Windows, compile uma cópia local fora da sincronização. A compilação inicial pode precisar de internet. Para baixar o APK, abra **Actions → Compilar APK de testes → Run workflow**. O artefato `arca-offline-debug-apk` fica disponível por 2 dias nas execuções manuais.
 
 ## Testes
 

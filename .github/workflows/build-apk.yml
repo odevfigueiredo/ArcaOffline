@@ -70,8 +70,11 @@ jobs:
           fi
 
       - name: Disponibilizar APK
+        if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: arca-offline-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+          retention-days: 2
+          compression-level: 0
